@@ -1,0 +1,56 @@
+{
+  "name": "@keeway/react-native",
+  "version": "0.1.0",
+  "description": "Keeway checkout for React Native and Expo: the Pay with Keeway button and the checkout sheet.",
+  "keywords": [
+    "keeway",
+    "checkout",
+    "payments",
+    "react-native",
+    "expo",
+    "usdc",
+    "naira"
+  ],
+  "homepage": "https://keeway.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/keewayhq/react-native.git"
+  },
+  "license": "MIT",
+  "author": "Keeway Labs Limited",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "react-native": "src/index.ts",
+  "source": "src/index.ts",
+  "files": [
+    "lib",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "rm -rf lib && tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-native": ">=0.76",
+    "react-native-svg": ">=15",
+    "react-native-webview": ">=13"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/react": "19.2",
+    "react": "19.2",
+    "react-native": "^0.86.3",
+    "react-native-svg": "^15.16.2",
+    "react-native-webview": "^14.0.1",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}
