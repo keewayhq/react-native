@@ -1,6 +1,6 @@
 import { POSTHOG_KEY as GENERATED_KEY } from "./env";
 
-export const VERSION = "0.1.1";
+export const VERSION = "0.1.2";
 
 /** Public PostHog project key, written at release time. Empty means analytics is off. */
 export const POSTHOG_KEY: string = GENERATED_KEY;
